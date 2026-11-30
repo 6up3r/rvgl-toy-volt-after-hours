@@ -91,6 +91,7 @@ Extract it into your RVGL folder so that the `levels` and `gfx` folders merge wi
 
 | Version | Released | What changed |
 | --- | --- | --- |
+| [1.0.1](https://github.com/6up3r/rvgl-toy-volt-after-hours/releases/tag/v1.0.1) | 30 November 2026 | the fixes of the Re-Volt World review: hairpins, dispatch arrow, Time Trial, paint tanks, grid, catwalk pipes, the R/C car boxes |
 | [1.0](https://github.com/6up3r/rvgl-toy-volt-after-hours/releases/tag/v1.0) | 19 November 2026 | First release |
 
 ## Reporting a problem
